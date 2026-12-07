@@ -1,6 +1,22 @@
 command_id: 7C6.7CE.22B002|fc=1
 test_cases:
 - expected_values:
+    K5_FLI_VOL: 10
+    K5_ODO_MI: 42140
+    K5_VPWR: 13.35938
+  response: |-
+    7CE100F62B002D00000
+    7CE210014AB00000000
+    7CE22A49C0000000000
+- expected_values:
+    K5_FLI_VOL: 15.5
+    K5_ODO_MI: 42106
+    K5_VPWR: 14.0625
+  response: |-
+    7CE100F62B002D00000
+    7CE21001FB400000000
+    7CE22A47A0000000000
+- expected_values:
     K5_FLI_VOL: 15.5
     K5_ODO_MI: 41635
     K5_VPWR: 14.14062
