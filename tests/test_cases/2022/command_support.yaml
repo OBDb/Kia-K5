@@ -134,6 +134,7 @@ unsupported_commands_by_ecu:
   "7D6":
   - 7D6.7DE.2106:K5_TP_1,K5_TP_2,K5_TP_3,K5_TP_4,K5_TT_1,K5_TT_2,K5_TT_3,K5_TT_4
   "7DF":
+  - 7DF.0106
   - 7DF.0131
   - 7DF.0134
   "7E0":
