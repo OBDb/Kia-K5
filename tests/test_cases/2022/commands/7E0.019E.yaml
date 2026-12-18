@@ -1,5 +1,14 @@
 command_id: 7E0.019E
 test_cases:
 - expected_values:
+    EXH_RATE: 8.6
+  response: 7E804419E002B
+- expected_values:
     EXH_RATE: 12.6
   response: 7E804419E003F
+- expected_values:
+    EXH_RATE: 32.2
+  response: 7E804419E00A1
+- expected_values:
+    EXH_RATE: 72
+  response: 7E804419E0168
